@@ -24,6 +24,21 @@ $ pip3 install ont_albacore-2.3.1-cp36-cp36m-manylinux1_x86_64.whl
 
 Check your installation by running 'read_fast5_basecaller.py'.
 
+## Install Cell Ranger for 10X 
+Download bcl2fastq from Illumina (http://sapac.support.illumina.com/sequencing/sequencing_software/bcl2fastq-conversion-software.html) and install.
+```bash
+$ wget http://sapac.support.illumina.com/content/dam/illumina-support/documents/downloads/software/bcl2fastq/bcl2fastq2-v2-20-0-linux-x86-64.zip
+$ sudo apt-get install unzip alien
+$ unzip bcl2fastq2-v2-20-0-linux-x86-64.zip 
+$  sudo alien bcl2fastq2-v2.20.0.422-Linux-x86_64.rpm 
+$  sudo dpkg -i ./bcl2fastq2_0v2.20.0.422-2_amd64.deb 
+```
+
+Download cellranger from 10X Genomics (https://support.10xgenomics.com/single-cell-gene-expression/software/downloads/latest) or gs://tklab-ngs/tools/ and Install.
+```bash
+$ curl -o cellranger-2.2.0.tar.gz "http://cf.10xgenomics.com/releases/cell-exp/cellranger-2.2.0.tar.gz?(with encrypted code)"
+$ tar xvzf cellranger-2.2.0.tar.gz 
+```
 ## Install MiniConda
 ```bash
 $ ./TKlab-toolbox/setup/install-Miniconda.sh
