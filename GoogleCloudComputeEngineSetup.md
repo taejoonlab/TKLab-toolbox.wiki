@@ -62,3 +62,9 @@ $ . ~/.bashrc
 ```bash
 $ /your_miniconda_path/conda update --all
 ```
+
+## Install Bioconda packages
+```bash
+$ ./TKlab-toolbox/setup/install-bioconda.sh
+```
+See [[https://github.com/taejoonlab/TKlab-toolbox/blob/master/setup/install-bioconda.sh]] for the list of packages.
