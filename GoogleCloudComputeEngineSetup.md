@@ -15,6 +15,15 @@ $ sudo apt-get dist-upgrade
 $ sudo apt-get autoremove
 ```
 
+## Install Albacore for MinION data
+You can download a whl file from https://community.nanoporetech.com/downloads or gs://tklab-ngs/tools/.
+```bash
+$ sudo apt install python3-pip
+$ pip3 install ont_albacore-2.3.1-cp36-cp36m-manylinux1_x86_64.whl
+```
+
+Check your installation by running 'read_fast5_basecaller.py'.
+
 ## Install MiniConda
 ```bash
 $ ./TKlab-toolbox/setup/install-Miniconda.sh
