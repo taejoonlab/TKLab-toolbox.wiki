@@ -8,6 +8,13 @@ $ cd git/
 $ git clone https://github.com/taejoonlab/TKlab-toolbox.git
 ```
 
+## Update all installed packages
+```bash
+$ sudo apt-get update
+$ sudo apt-get dist-upgrade
+$ sudo apt-get autoremove
+```
+
 ## Install MiniConda
 ```bash
 $ ./TKlab-toolbox/setup/install-Miniconda.sh
@@ -40,3 +47,18 @@ to PATH in your /home/taejoon_kwon/.bashrc ? [yes|no]
 [no] >>> 
 ```
 If you do not have any specific reason, just say ** yes**.
+
+## Update Conda
+```bash
+$ conda update --all
+```
+
+If you run 'conda' for the first time after installation, you may see 'the command not found' error. 
+(1) If you set up your PATH at the end of Miniconda installation (if you say 'yes' for the third question), just reload the setting as below (it will be automatically processed when you log in next time, so you do not need to do it each time).
+```bash
+$ . ~/.bashrc
+```
+(2) If you install Miniconda in different path, provide the full path to run conda script. 
+```bash
+$ /your_miniconda_path/conda update --all
+```
