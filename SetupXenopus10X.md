@@ -33,3 +33,15 @@ taejoon_kwon@tk-1:~/work/src$ tar xvzf cellranger-3.1.0.tar.gz
 ...
 taejoon_kwon@tk-1:~/work/src$
 ```
+
+# Setup the database
+```bash
+taejoon_kwon@tk-1:~/work$ rm XENLA_10X.tgz_.gstmp 
+taejoon_kwon@tk-1:~/work$ gsutil -m cp gs://tklab-10x/XENLA_10X.tgz .
+Copying gs://tklab-10x/XENLA_10X.tgz...
+\ [1/1 files][  8.4 GiB/  8.4 GiB] 100% Done  63.9 MiB/s ETA 00:00:00           
+Operation completed over 1 objects/8.4 GiB.                                      
+taejoon_kwon@tk-1:~/work$ tar xvzf XENLA_10X.tgz 
+...
+taejoon_kwon@tk-1:~/work$ 
+```
