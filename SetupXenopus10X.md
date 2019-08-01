@@ -1,5 +1,6 @@
 # Setup the programs
-`
+## Download cellranger-3 and bcl2fastq2.
+```bash
 taejoon_kwon@tk-1:~/$
 taejoon_kwon@tk-1:~/$ cd work/src
 taejoon_kwon@tk-1:~/work/src$ gsutil -m cp  gs://tklab-10x/src/cellranger-3* .
@@ -13,13 +14,22 @@ Copying gs://tklab-10x/src/bcl2fastq_1.8.4-2_amd64.deb...
 Operation completed over 2 objects/1.8 MiB.                                      
 taejoon_kwon@tk-1:~/work/src$ ls
 bcl2fastq2_0v2.20.0.422-2_amd64.deb  bcl2fastq_1.8.4-2_amd64.deb  cellranger-3.1.0.tar.gz
+taejoon_kwon@tk-1:~/work/src$
+```
+
+## Install bcl2fastq2
+```
 taejoon_kwon@tk-1:~/work/src$ sudo dpkg -i bcl2fastq2_0v2.20.0.422-2_amd64.deb 
 Selecting previously unselected package bcl2fastq2.
 (Reading database ... 60321 files and directories currently installed.)
 Preparing to unpack bcl2fastq2_0v2.20.0.422-2_amd64.deb ...
 Unpacking bcl2fastq2 (0v2.20.0.422-2) ...
 Setting up bcl2fastq2 (0v2.20.0.422-2) ...
+```
+
+## Install (untar) cellranger-3
+```
 taejoon_kwon@tk-1:~/work/src$ tar xvzf cellranger-3.1.0.tar.gz
 ...
 taejoon_kwon@tk-1:~/work/src$
-`
+```
