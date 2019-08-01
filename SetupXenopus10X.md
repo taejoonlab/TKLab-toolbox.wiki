@@ -1,0 +1,25 @@
+# Setup the programs
+`
+taejoon_kwon@tk-1:~/$
+taejoon_kwon@tk-1:~/$ cd work/src
+taejoon_kwon@tk-1:~/work/src$ gsutil -m cp  gs://tklab-10x/src/cellranger-3* .
+Copying gs://tklab-10x/src/cellranger-3.1.0.tar.gz...
+- [1/1 files][  1.1 GiB/  1.1 GiB] 100% Done  71.4 MiB/s ETA 00:00:00           
+Operation completed over 1 objects/1.1 GiB.                                      
+taejoon_kwon@tk-1:~/work/src$ gsutil -m cp  gs://tklab-10x/src/*.deb .
+Copying gs://tklab-10x/src/bcl2fastq2_0v2.20.0.422-2_amd64.deb...
+Copying gs://tklab-10x/src/bcl2fastq_1.8.4-2_amd64.deb...                       
+/ [2/2 files][  1.8 MiB/  1.8 MiB] 100% Done                                    
+Operation completed over 2 objects/1.8 MiB.                                      
+taejoon_kwon@tk-1:~/work/src$ ls
+bcl2fastq2_0v2.20.0.422-2_amd64.deb  bcl2fastq_1.8.4-2_amd64.deb  cellranger-3.1.0.tar.gz
+taejoon_kwon@tk-1:~/work/src$ sudo dpkg -i bcl2fastq2_0v2.20.0.422-2_amd64.deb 
+Selecting previously unselected package bcl2fastq2.
+(Reading database ... 60321 files and directories currently installed.)
+Preparing to unpack bcl2fastq2_0v2.20.0.422-2_amd64.deb ...
+Unpacking bcl2fastq2 (0v2.20.0.422-2) ...
+Setting up bcl2fastq2 (0v2.20.0.422-2) ...
+taejoon_kwon@tk-1:~/work/src$ tar xvzf cellranger-3.1.0.tar.gz
+...
+taejoon_kwon@tk-1:~/work/src$
+`
