@@ -27,6 +27,15 @@ Unpacking bcl2fastq2 (0v2.20.0.422-2) ...
 Setting up bcl2fastq2 (0v2.20.0.422-2) ...
 ```
 
+The .deb file above was created by RPM package using alien package as below.
+```
+$ wget http://sapac.support.illumina.com/content/dam/illumina-support/documents/downloads/software/bcl2fastq/bcl2fastq2-v2-20-0-linux-x86-64.zip
+$ sudo apt-get install unzip alien
+$ unzip bcl2fastq2-v2-20-0-linux-x86-64.zip 
+$ sudo alien bcl2fastq2-v2.20.0.422-Linux-x86_64.rpm 
+$ sudo dpkg -i ./bcl2fastq2_0v2.20.0.422-2_amd64.deb 
+```
+
 ## Install (untar) cellranger-3
 ```
 taejoon_kwon@tk-1:~/work/src$ tar xvzf cellranger-3.1.0.tar.gz
