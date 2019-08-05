@@ -54,3 +54,37 @@ taejoon_kwon@tk-1:~/work$ tar xvzf XENLA_10X.tgz
 ...
 taejoon_kwon@tk-1:~/work$ 
 ```
+# Run mkfastq 
+```bash
+#!/bin/bash
+CR="~/src/10X/cellranger-3.1.0/cellranger"
+
+ID="sample_id"
+INPUT_DIR="./SeqRunDIR"
+
+$CR mkfastq --id=$ID --run=$INPUT_DIR --csv="samplesheet-"$ID".csv"
+```
+
+* You should know the index info about this. 
+* If you do not know, run this script with arbitrary ID info, then use the barcode of 'Undetermined' FASTQ file (on their headers). Check them on 'chromium-indexes-sc3.csv' (available on GitHub) to find the right name of used Index.
+
+# Run count
+```bash
+#!/bin/bash
+ID="sample_id"
+FASTQ_DIR="sample_id/outs/fastq_path/HABCDEFG/sample_id"
+
+REF="../XENLA_10X/XENLA_GCA001663975v1_XBv9p2"
+
+# Set expected cell number
+EXP_CELLS=5000
+
+# Set the chemistry
+SC_CHEM="SC3Pv2"
+~/src/10X/cellranger-3.1.1/cellranger count --id=$ID"_count" --transcriptome=$REF\
+    --fastqs=$FASTQ_DIR --sample=$ID \
+    --chemistry=$SC_CHEM --expect-cells=$EXP_CELLS
+```
+
+# Repository
+* https://github.com/taejoonlab/TKLab-toolbox/tree/master/10x
