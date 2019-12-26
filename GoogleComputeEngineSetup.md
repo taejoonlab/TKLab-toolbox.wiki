@@ -24,6 +24,14 @@ $ pip3 install ont_albacore-2.3.1-cp36-cp36m-manylinux1_x86_64.whl
 
 Check your installation by running 'read_fast5_basecaller.py'.
 
+## Install Guppy for MinION data
+For GPU, Nvidia driver is better supported on xenial (16.04 LTS). Create the VM instance with xenial, not bionic (18.04 LTS).
+
+```bash
+$ ~/git/TKLab-toolbox/setup/install-cuda-xenial.sh
+$ ~/git/TKLab-toolbox/setup/install-ont.sh
+```
+
 ## Install Cell Ranger for 10X 
 Download bcl2fastq from Illumina (http://sapac.support.illumina.com/sequencing/sequencing_software/bcl2fastq-conversion-software.html) and install.
 ```bash
