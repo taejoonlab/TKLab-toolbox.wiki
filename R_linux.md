@@ -3,7 +3,7 @@ The conda platform works best for me.
 * Ref. https://docs.anaconda.com/anaconda/user-guide/tasks/using-r-language/
 
 Also it is recommended to create a separate environment. 
-```
+```base
 $ conda create -n r_env r-essentials r-base
 $ conda activate r_env
 ```
