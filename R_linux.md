@@ -8,3 +8,7 @@ The conda platform works best for me.
   `$ conda install -c conda-forge r-base`
   * The 'r' channel has an up-to-date R package. But sometimes it is not compatible with other package (i.e. readline). 
   `$ conda install -c r r-base`
+
+* readline error can be solved as `conda upgrade -c conda-forge readline`.
+  * Ref. https://github.com/conda-forge/rpy2-feedstock/issues/1
+  
